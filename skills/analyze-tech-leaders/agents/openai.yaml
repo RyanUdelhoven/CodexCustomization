@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Tech Leaders"
+  short_description: "Turn tech interviews into grounded career actions"
+  default_prompt: "Use $analyze-tech-leaders to extract supported actions and ways to demonstrate professional value from this interview."

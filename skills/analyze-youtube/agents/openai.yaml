@@ -1,4 +1,4 @@
 interface:
-  display_name: "Analyze YouTube"
-  short_description: "Resume video analysis and export grounded knowledge"
-  default_prompt: "Use $analyze-youtube to remove promotions automatically, analyze each section through checked stages, and save grounded knowledge to the durable library. Keep timestamps in evidence exports and omit them from the concise conversational synthesis."
+  display_name: "Retrieve YouTube Transcript"
+  short_description: "Preserve YouTube speech with provenance and timestamps"
+  default_prompt: "Use $analyze-youtube to retrieve or reuse this video's transcript and preserve its provenance without analyzing it."

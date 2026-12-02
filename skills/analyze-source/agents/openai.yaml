@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Source"
+  short_description: "Read sources deeply and synthesize grounded lessons"
+  default_prompt: "Use $analyze-source to analyze this material for my stated purpose and deliver one complete report."
