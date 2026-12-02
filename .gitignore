@@ -9,6 +9,8 @@
 /skills/*
 !/skills/AGENTS.md
 !/skills/analyze-youtube/
+!/skills/analyze-source/
+!/skills/analyze-tech-leaders/
 !/skills/approval-review/
 !/skills/task-research/
 !/skills/interview/

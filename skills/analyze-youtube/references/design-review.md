@@ -1,3 +1,5 @@
+> Current ownership supersedes the historical assignments below: analyze-youtube retrieves; analyze-source prepares and analyzes; analyze-tech-leaders supplies the career lens. Storage helpers stay at their existing paths for compatibility.
+
 # Durable YouTube workflow design review
 
 Reviewed November 14, 2026. Scope: extend the installed analyze-youtube skill, preserving acquisition, promotion removal, coverage validation and presentation behavior. No upstream skill was installed or executed.
