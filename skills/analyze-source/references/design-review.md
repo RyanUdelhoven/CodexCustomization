@@ -16,7 +16,7 @@ Preparation uses a general-skill reference rather than a third discoverable skil
 
 1. Supplied academic paper, “Assess whether its methods support its conclusions”: analyze-source, no retrieval or career lens. Read the full paper, identify question/study type/method, reread for analytical units, assess each, then one report. Source assertions and independent verification remain distinct.
 2. Supplied tech-leader interview, “What should I learn and demonstrate to stay employable?”: analyze-tech-leaders supplies criteria; analyze-source reads twice, maps interviewer questions/follow-ups, evaluates each and reports concrete supported actions with reasons and evidence of value. No assumed profession or per-question discussion pause.
-3. Unrelated TTRPG transcript, “Analyze this”: analyze-source asks the desired purpose and inspects independently; no invented TTRPG lens and no career guidance. No additional lens is installed.
+3. At the time of this review, a TTRPG transcript had no established lens, so analyze-source asked the desired purpose. The later [TTRPG skill](../../analyze-ttrpg/SKILL.md) now handles GM-focused reviews.
 4. Interview from another channel: identical career-lens applicability. A supplied “Silicone Valley Girl” transcript requires no channel-name gate; URL acquisition verifies source identity.
 5. Tech interview, “Evaluate the interviewer’s questioning”: explicit purpose controls; the general method assesses interview technique without injecting career advice.
 6. YouTube URL with analysis intent: retrieve only missing speech using analyze-youtube, then separate preparation and analysis under analyze-source. Transcript-only request stops at stage 01. Existing runs resume from their recorded stage without refetching.

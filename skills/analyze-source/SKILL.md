@@ -1,6 +1,6 @@
 ---
 name: analyze-source
-description: Analyze supplied transcripts, academic papers, discussions, narratives, demonstrations, or source collections through full readings and focused unit passes, then deliver one complete evidence-grounded report. Ask for the analytical purpose when no established lens fits. Does not retrieve transcripts.
+description: Analyze supplied transcripts, academic papers, discussions, narratives, demonstrations, or source collections through full readings and focused unit passes. Deliver a complete evidence-grounded report or use the established lens's requested format. Ask for the analytical purpose when no established lens fits. Does not retrieve transcripts.
 ---
 
 # Analyze a source
@@ -9,9 +9,9 @@ Own the reusable analysis method, independently of source format and analytical 
 
 ## Establish purpose and coverage
 
-Separate **format** (interview, paper, narrative) from **purpose** (career relevance, evaluating an argument, understanding an event). Honor an explicit question or alternative purpose. For tech-leader interviews seeking career/technology lessons, use [analyze-tech-leaders](../analyze-tech-leaders/SKILL.md) for relevance criteria, then execute the method here once. A lens delegates here; do not delegate back recursively.
+Separate **format** (interview, paper, narrative) from **purpose** (career relevance, evaluating an argument, understanding an event). Honor an explicit question or alternative purpose. For tech-leader interviews seeking career/technology lessons, use [analyze-tech-leaders](../analyze-tech-leaders/SKILL.md) for relevance criteria. For TTRPG source analysis with a GM focus or no other stated purpose, use [analyze-ttrpg](../analyze-ttrpg/SKILL.md). Apply the evidence method here once. A lens already in use need not be invoked again.
 
-When no established lens or explicit purpose matches, ask what the user wants to learn, assess, or do with the source. This includes an unrelated TTRPG source: do not invent its lens or apply career advice. Continue independent source inspection while waiting, but defer purpose-dependent conclusions. Do not request optional personal career details as a prerequisite.
+When no established lens or explicit purpose matches, ask what the user wants to learn, assess, or do with the source. Continue independent source inspection while waiting, but defer purpose-dependent conclusions. Do not request optional personal career details as a prerequisite.
 
 Identify source identity, date, supplied scope, stable locators, and missing material. Preserve originals and provenance. For promotional transcripts, read [preparation](references/preparation.md) before analysis. Preparation is a separate operation producing a derivative, never a silent change to raw evidence. Supplied papers need no promotion workflow merely because this skill applies.
 
@@ -25,6 +25,8 @@ Identify source identity, date, supplied scope, stable locators, and missing mat
 For long sources, full readings may use bounded pages and durable reading maps; a summary of an unread passage is not a reading. Track each pass separately. Reuse prepared material and prior evidence notes, but they do not replace the required first and second readings for a fresh analysis. When resuming, continue the recorded pass rather than restarting completed work. If access or context limits prevent full reading, label the result partial and state the gaps.
 
 ## Evidence and final report
+
+When analyze-ttrpg is the active lens, complete the evidence passes and let that skill govern delivery, visible timestamps, filing and temporary cleanup. Its shortlist and selected expansions take the place of the default report and curated exports.
 
 Keep source assertions, agent interpretations/recommendations, independently verified facts, uncertainty and disagreements distinct. Anchor each unit and recommendation to source IDs, page/section locators or timestamps in working evidence. Preserve counterexamples, omitted context and uncertain transcription. Use brief linked citations or locators where useful; timestamps remain in evidence records and appear in chat only when requested.
 
