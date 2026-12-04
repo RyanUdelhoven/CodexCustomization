@@ -55,6 +55,4 @@ Update concise project instructions with the bookmark URL, prerequisites, normal
 
 Reference: [Coulson repository and release documentation](https://github.com/ratazzi/coulson), [v0.4.2 changes](https://github.com/ratazzi/coulson/releases/tag/v0.4.2). Use installed help as the CLI authority.
 
-## Scope with other workflows
-
-For an existing Sites project, preserve its source and hosting conventions. Local Docker or Coulson work does not request a new hosted Site or publication; use Sites only for separately requested Sites operations. Ordinary packaging does not require an architecture review, refactor, or documentation audit. Update directly relevant run instructions and reuse existing verification evidence.
+Coulson registration authorizes local startup only. Public hosting requires a separate request.

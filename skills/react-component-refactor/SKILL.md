@@ -5,11 +5,6 @@ description: Restructure existing React components while preserving public props
 
 # React Component Refactor
 
-- Map callers and baseline the relevant interactions. Identify state ownership, identity and keys, provider boundaries, refs, and effects before moving code.
-- Keep extraction tied to a specific responsibility. Preserve mount behavior, controlled and uncontrolled semantics, and public contracts. Check rendering boundaries when moving code across modules.
-- Review the diff for behavior drift. Run existing checks and exercise the interactions most likely to change when components move.
-- Use component building when the request changes functionality. Use profiling when performance improvement is the primary objective.
+Before extraction, trace callers and baseline affected interactions. Check keys, state ownership, providers, refs, effects, and rendering boundaries. After moving the component, exercise the same interactions to verify mount behavior and controlled or uncontrolled state.
 
-## Working with other skills
-
-This skill leads component-only refactors. For broader restructuring, focused-refactor owns sequencing and the overall verification plan. Apply the React identity and state checks to affected components and carry their results into that plan.
+For broader refactors, contribute these checks to focused-refactor’s verification plan. Route functionality changes to react-component-builder and performance work to react-performance-profiling.

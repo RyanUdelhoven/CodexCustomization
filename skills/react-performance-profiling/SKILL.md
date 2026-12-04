@@ -5,11 +5,6 @@ description: Measure and improve React performance when the task targets slow re
 
 # React Performance Profiling
 
-- For a React-only investigation, define the scenario and metric. Capture a baseline with the same build mode, inputs, and environment intended for follow-up.
-- Choose evidence that matches the symptom. Use React profiling for render cost, browser traces for interaction or network timing, and build reports for bundle composition.
-- Change the measured bottleneck. Check whether the change affects correctness and repeat the same measurement, accounting for run-to-run variation.
-- Report baseline, result, and test conditions. If profiling is unavailable, distinguish hypotheses from measured findings.
+Use the React Profiler for render costs, browser traces for interactions and network waterfalls, and build reports for bundle size. Measure the same scenario before and after the change, holding inputs, environment, and build mode constant. Check correctness and report measurements with conditions and run-to-run variation. Label unmeasured explanations as hypotheses.
 
-## Working with other skills
-
-This skill leads React UI performance investigations. For a cross-layer bottleneck, performance-optimizer owns the workload, baseline, and comparison. Use the React profiling methods above for the UI segment and contribute those measurements to the shared comparison.
+For cross-layer investigations, contribute UI measurements to performance-optimizer’s shared baseline and comparison.

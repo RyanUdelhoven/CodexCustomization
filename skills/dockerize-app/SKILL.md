@@ -41,6 +41,4 @@ Consult current official guidance for uncertain version-specific behavior:
 - [Docker build guidance](https://docs.docker.com/build/building/best-practices/)
 - [Compose readiness](https://docs.docker.com/compose/how-tos/startup-order/)
 
-## Scope with other workflows
-
-For an existing Sites project, preserve its source and hosting conventions. Local Docker or Coulson work does not request a new hosted Site or publication; use Sites only for separately requested Sites operations. Ordinary packaging does not require an architecture review, refactor, or documentation audit. Update directly relevant run instructions and reuse existing verification evidence.
+Preserve existing Sites source and hosting conventions during packaging. Update the local run instructions when they change.
