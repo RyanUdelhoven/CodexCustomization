@@ -1,11 +1,17 @@
 ---
 name: skill-deconfliction
-description: Check existing skill capabilities before adding new reusable Codex behavior, resolve amendment choices, and deconflict skill creation or updates before finalizing. Also use for requested skill-set audits; review ownership, handoffs, shared dependencies, and duplicated workflows.
+description: Check existing skill capabilities before adding new reusable Codex behavior, resolve amendment choices, and deconflict skill creation or updates before finalizing. Also use for requested skill-set audits; review ownership, handoffs, shared dependencies, and guidance already covered by normal model behavior.
 ---
 
 # Deconflict the skill set
 
 Treat the installed and session-available skills as an interacting system. A creation or update starts the review; it does not define the review boundary. Apply this workflow to instruction, reference, metadata, or invocation-policy changes that can affect skill behavior, including changes to this skill itself.
+
+## Check what the customization adds
+
+For each proposed or reviewed capability, ask what would change on a representative request if the model used its existing tools and instructions alone. Keep user preferences, local constraints, or steps that prevent a concrete failure. Skip additions that ordinary model behavior already covers. During authorized edits, prune redundant wording and references. Remove an entire in-scope skill or capability when nothing useful remains, after checking its callers, triggers, and configuration. For review-only requests, identify the proposed cuts.
+
+Treat when, how often, and how early a skill runs as user-visible behavior. A trigger can be the entire reason to keep a skill. Compare names, discovery descriptions, invocation settings, hooks, and caller instructions before and after pruning. Preserve cues for proactive use even when the procedure is familiar. If equivalent activation is uncertain, keep the existing trigger and prune the body. Ask before intentionally narrowing activation unless the user already requested that change.
 
 ## New-capability preflight
 
@@ -23,7 +29,7 @@ a named capability, or an amendment choice already given for this task, settles
 the choice; do not ask again. If several owners fit, explain their division and
 ask about the unresolved scope rather than selecting a duplicate arbitrarily.
 
-If no match exists, say so and proceed with the authorized new capability. An
+If no owner exists and the capability adds distinct behavior, proceed with the authorized addition. An
 unavailable library is a disclosed discovery limit, not evidence of no overlap.
 This gate concerns reusable agent capabilities, skills, and their workflow/hook
 behavior. Ordinary app features do not request skill authoring merely because
