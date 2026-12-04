@@ -85,6 +85,10 @@ cleanup follow [the shared workflow](rules/merge-push.md#integration-and-conflic
 After resolving and checking a branch, commit necessary changes, publish through
 the protected PR workflow, verify its tip in live main, and only then delete it.
 
+## Chat titles
+
+Apply `chat-naming` at the close of the first assistant turn in each new chat. Reapply it on request or when a clear change of purpose makes the current title stale.
+
 ## Routine inspection and skill recording
 
 Perform routine read-only inspection without conversational permission. Run
