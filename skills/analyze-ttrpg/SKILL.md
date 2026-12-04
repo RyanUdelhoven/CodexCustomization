@@ -27,6 +27,8 @@ In the neutral expansion, explain how the creator says a constraint makes play i
 
 Keep the source location, rationale and outcome available for each candidate. Follow the acquisition skill's source-storage choice. Keep the shortlist and discussion in the chat, and skip curated transcript-library exports. Each directly approved entry can be filed while other topics remain open. For an explicitly temporary source, retain evidence through the selected expansions and any outstanding source questions, then follow the consumer's checked cleanup.
 
+For a separate request to aggregate category-matched chats or consult their dated reference summaries, [analyze-source's category-summary workflow](../analyze-source/references/category-summaries.md) owns synthesis, the saved discussion snapshot and explicit archive handling. That user-requested summary is distinct from automatic per-video exports and approval to file individual GM entries. Preserve rejected ideas, user conclusions and unresolved items as such; aggregation does not adopt them as standing GM preferences or authorize vault edits. Do not archive chats with unfinished individual filing work.
+
 ## Shortlist, expand and discuss
 
 1. **Shortlist.** Return only consecutively numbered titles, one per distinct candidate. Use precise, neutral titles. Omit introductions, timestamps, categories, recommendations and selection prompts. If nothing qualifies, say so plainly. If source access is incomplete, disclose the gap before claiming a completed shortlist.

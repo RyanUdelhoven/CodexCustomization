@@ -2,6 +2,8 @@
 
 # Collections: reusable evidence, different analytical purposes
 
+For aggregation of categorized analysis **chats**, discussion, dated local reference documents, and explicitly requested source-chat archiving, use [category-summaries.md](category-summaries.md). That workflow reuses the comparison and evidence principles here without requiring chat histories to fit `collection.py`'s video/document schema. The helper's exports do not archive chats or become category-summary records automatically. Ordinary transcript/document corpus work below remains unchanged.
+
 Use this layer for a requested corpus, channel, or iterative comparison across saved
 transcripts/documents. Ordinary single-video work keeps the five-stage durable
 protocol; do not create a collection merely to summarize one video. This is a

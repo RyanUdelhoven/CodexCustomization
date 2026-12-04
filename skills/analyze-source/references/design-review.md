@@ -27,3 +27,26 @@ These are static instruction walkthroughs, not executed model analyses. No video
 ## Validation
 
 All three entrypoints passed skill-creator quick_validate and the reviewed protected validator. UI metadata and 22 maintained relative Markdown links passed inspection. All 26 existing helper tests passed; git diff --check passed. Reviewed the changed retrieval entrypoint, new analysis entrypoints, migrated contracts and repository allowlist. The allowlist now includes both new skill directories. Helper tests validate storage/coverage behavior, not semantic reading or recommendation quality. System Python lacks PyYAML; the existing analyze-youtube isolated interpreter supplies it without a dependency installation.
+
+## December 4 extension: rolling category references
+
+The user selected extending analyze-source, saving under the local Idle Chatter project's `Analysis Summaries` folder, and the explicit “finalize and archive” signal. Category prefixes now support cross-chat synthesis and future reference retrieval in addition to naming. This task configures the reusable workflow; it does not aggregate existing chats, write a live reference snapshot, or archive anything.
+
+The targeted interaction review covers analyze-source, its collection contracts and metadata, analyze-tech-leaders, analyze-ttrpg, skill-creator, skill-deconfliction and feature-branch. The Page writer's established-destination rule preserves the user's chosen local reference folder; DOCX/PDF production remains with format skills when requested. No transcript acquisition, paid service, automation, Obsidian change or publication is introduced. This is not a full skill-set audit.
+
+The new [category-summary protocol](category-summaries.md) owns chat selection, synthesis, discussion, dated immutable documents/manifests, checked source-chat archival and subsequent reference use. It reuses the collection method without altering the video/document helper's schema. The TTRPG compatibility paragraph separates category summaries from item-level GM filing approval and keeps unfinished filing chats open. The active synthesis chat remains open by default, while its relevant discussion is included in the saved document.
+
+Static walkthroughs cover these cases:
+
+- A completed unchanged batch: explicit finalization saves/verifies the snapshot before archiving only its named source chats.
+- A source changed or became active: reread changes; keep unsettled or active work open.
+- A save fails or access is denied: keep the draft and leave source chats unarchived.
+- An archive result is unknown or partial: inspect exact targets, preserve confirmed outcomes, and report remaining work.
+- A later opinion uses old evidence: retrieve a relevant finalized snapshot, check integrity, cite its date and preserve uncertainty.
+- A new batch includes prior material: distinguish background snapshots, repeated source identities and reopened-chat deltas.
+- A TTRPG chat has pending filing: preserve its pending action and its individual approval requirements.
+- A single video finishes: rename as before; no automatic aggregation, library write or archival occurs.
+
+The existing storage/helper code is unchanged. Structural validators, UI metadata and maintained relative links are checked separately from semantic walkthroughs. Archive-tool behavior, external-folder writes and real cross-chat retrieval remain unexecuted here; no live source data is used as a test fixture.
+
+An independent read-only reviewer identified four lifecycle gaps: material updates after finalization, interruption between archival and receipt recording, earlier synthesis chats re-entering source batches, and other-project snapshots entering default retrieval. The coordinated corrections require renewed finalization after material revisions, persist the frozen targets before calls and reconcile state on resume, exclude synthesis chats by stable identity, and filter snapshots by verified input project scope. A focused independent recheck confirmed those findings resolved with no remaining concrete issue. This remains a static instruction review, not live archive or storage testing.
