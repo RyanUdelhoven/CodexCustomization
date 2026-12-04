@@ -7,6 +7,7 @@
 !/config.example.toml
 !/skills/
 /skills/*
+!/skills/chat-naming/
 !/agents/
 /agents/*
 !/agents/architect.toml
