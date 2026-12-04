@@ -50,13 +50,7 @@ For supplied material outside those schemas, use a lightweight evidence/reading 
 
 ## Rename the chat after analysis
 
-After completing the source analysis and checking its report or the active lens's initial deliverable, use `set_thread_title` to rename the current chat as `Category—Specifics`, with an em dash and no surrounding spaces. The category is one word; the specifics contain one to four words, excluding the category. This user-selected format supersedes the older four-word total limit for analysis titles. Apply it to every supported source format and lens, including tech-leader interviews and TTRPG shortlists; later discussion or filing need not finish first. Do not rename during acquisition or an incomplete analysis.
-
-Use stable, broad category names such as `TTRPGs`, `Tech`, `Cooking`, and `Fitness`. Reuse an established category instead of alternating synonyms such as `Tech`, `AI`, and `Technology` for similar discussions. Add a category when an existing one does not fit. For overlapping subjects, choose the category matching the user's main analytical purpose.
-
-Make the specifics identify the actual topic discussed, rather than a generic analysis label, channel name, promotional video title, or workflow name. Include a person's name only when it helps distinguish the discussion. Use the shared topic for a collection. Examples: `TTRPGs—Fantasy Army Logistics`, `Tech—AI Hiring and Networking`, and `Tech—AI Portfolio Evidence`.
-
-Preserve an explicit user title. Leave an existing title unchanged when it already follows this convention and identifies the analyzed topic well. Use only a verified current-chat identity or the tool's current-chat default. If renaming is unavailable or fails, continue without claiming success. The general skill owns this completion step; lenses reuse it without duplicating it. This step renames the current analysis chat only; renaming other existing chats requires a separate request.
+After checking the report or the active lens’s initial deliverable, apply the [analysis title convention](../chat-naming/SKILL.md#analysis) to the current chat. All lenses share this checkpoint. Later discussion and filing can proceed independently.
 
 ## Maintenance review
 
