@@ -1,4 +1,4 @@
 interface:
   display_name: "Analyze TTRPG Sources"
-  short_description: "Review GM methods, rules, lessons, and encounter ideas"
+  short_description: "Review GM techniques, game design, and worldbuilding constraints"
   default_prompt: "Use $analyze-ttrpg to review this TTRPG source and show me numbered titles to choose from."
