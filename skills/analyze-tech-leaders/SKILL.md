@@ -1,17 +1,19 @@
 ---
 name: analyze-tech-leaders
-description: Analyze tech-leader interviews for actionable job-market relevance, technology learning, hiring, and demonstrable professional value, including Silicone Valley Girl or Silicon Valley Girl interviews. Applies across channels; reuse analyze-source and honor explicit alternative purposes. Does not acquire transcripts.
+description: Analyze tech-leader interviews for actionable job-market relevance, technology learning, hiring, and demonstrable professional value. Applies across channels; reuse analyze-source and honor explicit alternative purposes. Does not acquire transcripts.
 ---
 
 # Learn from tech-leader interviews
 
 This skill supplies a career and technology relevance lens. [Analyze-source](../analyze-source/SKILL.md) owns all readings, focused analysis, evidence checks and the single complete report. Load it and execute its method once. Use supplied transcripts or existing prepared sources; if speech is missing, analyze-youtube owns retrieval. Never combine retrieval and analysis here.
 
-Apply across tech-leader interviews, including the user's “Silicone Valley Girl” channel reference (also discoverable as “Silicon Valley Girl”). Do not require channel membership or spelling confirmation to analyze supplied material. Verify actual source identity when routing a real URL; a familiar name alone does not establish provenance.
+Apply across channels. A familiar channel alias can help discover the intended interview. Verify actual source identity when routing a real URL; a familiar name alone does not establish provenance.
 
 ## Relevance criteria
 
 Default to what the user can do to remain relevant in the job market, learn useful technology, get hired, and demonstrate value beyond operating an AI interface. No role, skill inventory or career target is established: give broadly applicable guidance and qualify role-specific opportunities. Personalization is optional; use supplied context without inventing it.
+
+For selected research, use the private `tech` topic and its named priority questions. Keep every substantive host question and its answer, including lessons from the guest’s own business. Omit purely biographical or family questions from the catalog. Substantive spontaneous remarks can contribute evidence too.
 
 Structure analytical units around the **interviewer's questions and the answers**, keeping substantive follow-ups, changed premises, caveats and disagreement. A question with no practical implication still receives a concise substantive summary; do not manufacture career advice.
 
