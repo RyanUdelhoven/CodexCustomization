@@ -17,12 +17,12 @@ Preparation uses a general-skill reference rather than a third discoverable skil
 1. Supplied academic paper, “Assess whether its methods support its conclusions”: analyze-source, no retrieval or career lens. Read the full paper, identify question/study type/method, reread for analytical units, assess each, then one report. Source assertions and independent verification remain distinct.
 2. Supplied tech-leader interview, “What should I learn and demonstrate to stay employable?”: analyze-tech-leaders supplies criteria; analyze-source reads twice, maps interviewer questions/follow-ups, evaluates each and reports concrete supported actions with reasons and evidence of value. No assumed profession or per-question discussion pause.
 3. At the time of this review, a TTRPG transcript had no established lens, so analyze-source asked the desired purpose. The later [TTRPG skill](../../analyze-ttrpg/SKILL.md) now handles GM-focused reviews.
-4. Interview from another channel: identical career-lens applicability. A supplied “Silicone Valley Girl” transcript requires no channel-name gate; URL acquisition verifies source identity.
+4. Interview from another channel: identical career-lens applicability. A supplied transcript requires no channel-name gate; URL acquisition verifies source identity.
 5. Tech interview, “Evaluate the interviewer’s questioning”: explicit purpose controls; the general method assesses interview technique without injecting career advice.
 6. YouTube URL with analysis intent: retrieve only missing speech using analyze-youtube, then separate preparation and analysis under analyze-source. Transcript-only request stops at stage 01. Existing runs resume from their recorded stage without refetching.
 7. Existing corpus with a new question: reuse raw/prepared sources and inventory, record the new analytical purpose, update affected evidence and conclusions, and preserve hash invalidation and export checks.
 
-These are static instruction walkthroughs, not executed model analyses. No videos were acquired and no external verification of video claims was requested. The spelling alias supports discovery; it does not claim independent channel verification.
+These are static instruction walkthroughs, not executed model analyses. No videos were acquired and no external verification of video claims was requested.
 
 ## Validation
 
@@ -30,7 +30,7 @@ All three entrypoints passed skill-creator quick_validate and the reviewed prote
 
 ## December 4 extension: rolling category references
 
-The user selected extending analyze-source, saving under the local Idle Chatter project's `Analysis Summaries` folder, and the explicit “finalize and archive” signal. Category prefixes now support cross-chat synthesis and future reference retrieval in addition to naming. This task configures the reusable workflow; it does not aggregate existing chats, write a live reference snapshot, or archive anything.
+The user selected extending analyze-source, saving to the selected local project's category-summary folder, and the explicit “finalize and archive” signal. Category prefixes now support cross-chat synthesis and future reference retrieval in addition to naming. This task configures the reusable workflow; it does not aggregate existing chats, write a live reference snapshot, or archive anything.
 
 The targeted interaction review covers analyze-source, its collection contracts and metadata, analyze-tech-leaders, analyze-ttrpg, skill-creator, skill-deconfliction and feature-branch. The Page writer's established-destination rule preserves the user's chosen local reference folder; DOCX/PDF production remains with format skills when requested. No transcript acquisition, paid service, automation, Obsidian change or publication is introduced. This is not a full skill-set audit.
 
