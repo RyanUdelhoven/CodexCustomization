@@ -1,6 +1,6 @@
 ---
 name: analyze-source
-description: Analyze supplied sources through full readings and focused unit passes. Aggregate categorized analysis chats into a discussed, dated reference summary; finalize and archive its included source chats only on that explicit instruction. Consult relevant saved category summaries for later questions and opinions. Use the active lens's format and ask for purpose when none fits. Does not retrieve transcripts.
+description: Register selected sources and track interview evidence, evolving questions and dated concepts in a configured private research workspace. Analyze supplied sources through full readings and focused unit passes. Aggregate categorized analysis chats into a discussed, dated reference summary; finalize and archive its included source chats only on that explicit instruction. Consult relevant saved category summaries for later questions and opinions. Use the active lens's format and ask for purpose when none fits. Does not retrieve transcripts.
 ---
 
 # Analyze a source
@@ -9,7 +9,7 @@ Own the reusable analysis method, independently of source format and analytical 
 
 ## Choose the operation
 
-For a new source analysis, follow the readings below. For aggregation of category-matched chats, discussion, or the explicit “finalize and archive” instruction, read [rolling category summaries](references/category-summaries.md) and use its lifecycle. For later questions or opinions related to saved analyses, use that reference's retrieval mode first; do not restart ingestion or the full analysis pipeline merely to consult a summary. These are separate operations under one owner.
+For links selected for an ongoing research collection, including a pasted list, start with [private intake](references/private-intake.md). Record every item before acquiring material; group progress and failures in the response. Capture substantive interview exchanges and update the applicable topic using [living topics](references/living-topics.md). Registration alone is a lightweight operation. For a request to ingest interviews, continue through available evidence, topic updates and a brief account of what changed. For a full analysis, follow the readings below. For aggregation of category-matched chats, discussion, or the explicit “finalize and archive” instruction, read [rolling category summaries](references/category-summaries.md) and use its lifecycle. For later questions or opinions related to saved analyses, use that reference's retrieval mode first; do not restart ingestion or the full analysis pipeline merely to consult a summary. These are separate operations under one owner.
 
 ## Establish purpose and coverage
 
@@ -44,7 +44,7 @@ For existing YouTube Research runs or requested persistent transcript analysis, 
 
 For corpus comparison or repeated purposes over saved transcripts/documents, read [collections](references/collections.md). Reuse source inventory and preparation; keep purpose-specific conclusions separate. Apply the full readings and focused passes to selected sources; disclose partial corpus coverage. No acquisition is implied by collection membership.
 
-For categorized chat aggregation and the reference library at `/Users/ryanudelhoven/Documents/ChatGPT/Idle Chatter/Analysis Summaries`, use [the rolling-summary protocol](references/category-summaries.md). The category prefix is also a grouping key for synthesis, not just a naming label. Do not start aggregation or archive anything merely because a single-source analysis finished.
+For categorized chat aggregation and the configured private reference library, use [the rolling-summary protocol](references/category-summaries.md). The category prefix is also a grouping key for synthesis, not just a naming label. Do not start aggregation or archive anything merely because a single-source analysis finished.
 
 For supplied material outside those schemas, use a lightweight evidence/reading map and unit notes in the authorized workspace when persistence is needed. Do not force papers into video-run schemas or silently save private material elsewhere. Durable work survives interruption; report its resume path. Temporary transcript handling follows [workspace contracts](references/workspace.md), including cleanup only after the consuming report is checked.
 

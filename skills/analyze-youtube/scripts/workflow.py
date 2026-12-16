@@ -52,10 +52,10 @@ def owned(path):
 
 
 @contextmanager
-def locked(path):
+def locked(path, *, blocking=False):
     path = owned(path)
     with (path / '.lock').open('a') as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        fcntl.flock(lock, fcntl.LOCK_EX if blocking else fcntl.LOCK_EX | fcntl.LOCK_NB)
         os.utime(path / 'manifest.json', None)
         yield path
         if path.exists():
@@ -113,18 +113,32 @@ def sponsorblock(identifier):
         return {'status': 'unavailable', 'segments': []}
 
 
+def acquire(path, url, languages, model):
+    """Complete a reserved run. Already saved speech survives a durable retry."""
+    identifier = video_id(url)
+    if (path / 'raw.json').exists():
+        data = load(path / 'raw.json')
+        if data.get('video_id') != identifier or not data.get('segments'):
+            raise ValueError('Saved acquisition does not match the reserved video')
+    else:
+        data = retrieve(identifier, languages, model,
+                        Path(__file__).resolve().parents[1] / '.runtime' / 'models', audio_parent=path)
+        data['segments'] = [dict(row, id=i) for i, row in enumerate(data['segments'])]
+        save(path / 'raw.json', data)
+    if (path / 'sponsorblock.json').exists():
+        hints = load(path / 'sponsorblock.json')
+    else:
+        hints = sponsorblock(identifier)
+        save(path / 'sponsorblock.json', hints)
+    return {'run': str(path), 'segments': len(data['segments']), 'source': data['source'],
+            'sponsorblock_status': hints['status']}
+
+
 def start(url, languages, model):
     path = create()
     try:
         with locked(path):
-            data = retrieve(video_id(url), languages, model,
-                            Path(__file__).resolve().parents[1] / '.runtime' / 'models', audio_parent=path)
-            data['segments'] = [dict(row, id=i) for i, row in enumerate(data['segments'])]
-            save(path / 'raw.json', data)
-            hints = sponsorblock(data['video_id'])
-            save(path / 'sponsorblock.json', hints)
-            return {'run': str(path), 'segments': len(data['segments']), 'source': data['source'],
-                    'sponsorblock_status': hints['status']}
+            return acquire(path, url, languages, model)
     except BaseException:
         shutil.rmtree(path)
         raise
