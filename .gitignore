@@ -97,3 +97,16 @@
 !/rules/publish-helper.md
 !/rules/merge-push.md
 !/rules/secret-prevention.md
+
+# Private research records and local evidence never belong in distributed skills.
+**/research.json
+**/sources/youtube-*.json
+**/sources/url-*.json
+**/topics/*/evidence/
+**/topics/*/questions/
+**/topics/*/concepts/
+**/topics/*/reflections/
+**/topics/*/summaries/
+**/runs/run-*/
+**/.acquisitions/
+**/*.archive.json

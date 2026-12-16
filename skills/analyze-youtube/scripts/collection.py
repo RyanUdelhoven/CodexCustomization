@@ -350,7 +350,7 @@ def reindex(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--library', type=Path, default=Path(lib.os.environ.get('YOUTUBE_RESEARCH_HOME', str(lib.DEFAULT))))
+    parser.add_argument('--library', type=Path, default=None)
     sub = parser.add_subparsers(dest='command', required=True)
     for command in ('create', 'purpose', 'status', 'save', 'check', 'read', 'export', 'index'):
         p = sub.add_parser(command)
@@ -366,7 +366,7 @@ def main():
             p.add_argument('--offset', type=int, default=0); p.add_argument('--limit', type=int, default=30)
     args = parser.parse_args()
     try:
-        root = lib.setup(args.library)
+        root = lib.setup(args.library or lib.research_settings.evidence_root())
         if args.command == 'create':
             result = {'collection': str(create(root, args.collection, args.title))}
         else:
