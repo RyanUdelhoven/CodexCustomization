@@ -46,6 +46,8 @@ and deconfliction; research-backed-skill-builder owns relevant evidence gatherin
 6. **Validate and finalize once.** Walk representative requests against the final combined wording. Validate frontmatter, references, and invocation settings for every changed skill. Use the skill-creator validator when available and report dependency or execution limits accurately. Review the complete change set, then install or finalize the coordinated updates. Include edits produced by deconfliction in this same cycle; do not recursively start another cycle for each corrective edit. Reopen affected checks only when a later change introduces a new interaction.
 7. **Report coverage and outcomes.** Name the inventory scope, skills read in depth, changes made across the set, material conflicts left unresolved, representative walkthrough results, and validation limits. Distinguish metadata inventory, static walkthroughs, and executed behavior tests. Do not claim set-wide deconfliction after reviewing only the initiating skill or checking file structure.
 
+For changed staged workflows or resumable artifacts, use the [context and cold walk checks](references/workflow-checks.md) during step 6. Reuse results from authoring.
+
 For an explicitly requested review without edits, report findings and proposed wording rather than applying changes. Honor an explicitly restricted edit scope while still identifying interactions outside it; report those external issues without changing them.
 
 ## Completion report

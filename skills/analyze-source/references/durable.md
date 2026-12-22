@@ -48,6 +48,8 @@ ROOT/
 
 Video IDs form stable record identities, independent of titles. Each run has its own identity; export revisions combine it with an input content fingerprint. Changed analysis exports a new revision, retaining previous results. Indexes list all completed revisions; consumers should select the desired revision per video to avoid duplicate retrieval. Never manually edit generated indexes. A run is private working evidence; `videos/` is the curated retrieval boundary. Promotion logs and raw speech are never copied into retrieval exports. Audio is still deleted after local transcription. Durable files have no automatic expiry; remove a specific run or revision only on user request. No database, vector service, paid API, or new package is required.
 
+For quotes, classified gaps, shared ideas or a map of selected revisions, use [evidence relationships](relationships.md). Keep the existing reading and checkpoint requirements.
+
 ## Resume and checkpoints
 
 At each transition run `check RUN STAGE --review TEXT`. Checkpoints store hashes of all stage outputs and upstream inputs. `status` reports `pending`, `pass`, or `stale`, and the first stage to resume. The next mutation requires its upstream check. A changed clean transcript, outline, note, claim ledger, or report invalidates dependent checks; rerun affected stages and checks before export. Recleaning also removes sections/notes using the existing helper’s invalidation behavior.

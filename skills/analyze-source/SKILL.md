@@ -1,6 +1,6 @@
 ---
 name: analyze-source
-description: Register selected sources and track interview evidence, evolving questions and dated concepts in a configured private research workspace. Analyze supplied sources through full readings and focused unit passes. Aggregate categorized analysis chats into a discussed, dated reference summary; finalize and archive its included source chats only on that explicit instruction. Consult relevant saved category summaries for later questions and opinions. Use the active lens's format and ask for purpose when none fits. Does not retrieve transcripts.
+description: Register selected sources and track interview evidence, evolving questions and dated concepts in a configured private research workspace. Analyze supplied sources through full readings and focused unit passes. Map shared ideas across saved research exports. Aggregate categorized analysis chats into a discussed, dated reference summary; finalize and archive its included source chats only on that explicit instruction. Consult relevant saved category summaries for later questions and opinions. Use the active lens's format and ask for purpose when none fits. Does not retrieve transcripts.
 ---
 
 # Analyze a source
@@ -18,6 +18,12 @@ Separate **format** (interview, paper, narrative) from **purpose** (career relev
 When no established lens or explicit purpose matches, ask what the user wants to learn, assess, or do with the source. Continue independent source inspection while waiting, but defer purpose-dependent conclusions. Do not request optional personal career details as a prerequisite.
 
 Identify source identity, date, supplied scope, stable locators, and missing material. Preserve originals and provenance. For promotional transcripts, read [preparation](references/preparation.md) before analysis. Preparation is a separate operation producing a derivative, never a silent change to raw evidence. Supplied papers need no promotion workflow merely because this skill applies.
+
+## Select context and preserve shared ideas
+
+For each pass, start from the question, current source version and saved coverage. Load the applicable lens and stage contract as references. Skip unrelated purposes, past drafts and raw archives outside the required readings unless an ambiguity, contradiction or stale dependency requires them. Record pages or IDs actually read and stage token usage when available. Around 8,000 tokens is a diagnostic for redundant context only. Page longer inputs and preserve both complete readings and all focused passes.
+
+When reusing ideas across deliverables, shortening quotations, recording unresolved gaps or mapping accumulated exports, follow [evidence relationships](references/relationships.md). Use the same distinctions in lightweight notes without creating a durable library.
 
 ## Read, map, and analyze
 

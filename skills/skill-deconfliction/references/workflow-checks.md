@@ -1,0 +1,5 @@
+# Check a staged workflow
+
+Choose one ordinary task and one interruption, stale input or nearby non-trigger. For each applicable stage, identify required working inputs, stable references, conditional reads and the specific reason to expand. Compare those routes with what the reader actually opened. Skip other runs and unused modes. Trace a required reference to its current version. A missing reference is a defect. A future input needs a producer and becomes blocking only when consumed.
+
+For resumable outputs, run the [cold walk](../../handoff-writer/SKILL.md#cold-walk) on a representative artifact. For an instruction-only workflow, follow the entry and selected contract to the next decision. Check failures stop unsafe continuation. Record actual files or pages read and observed token usage when available. Label estimates and shared measurements. Around 8,000 tokens per stage is a prompt to inspect unnecessary reads, never a ceiling, validation failure or reason to skip coverage. Page long inputs and retain progress. Keep packaging and link results separate from decisions a reader demonstrated.
