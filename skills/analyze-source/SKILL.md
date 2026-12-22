@@ -1,6 +1,6 @@
 ---
 name: analyze-source
-description: Register selected sources and track interview evidence, evolving questions and dated concepts in a configured private research workspace. Analyze supplied sources through full readings and focused unit passes. Map shared ideas across saved research exports. Aggregate categorized analysis chats into a discussed, dated reference summary; finalize and archive its included source chats only on that explicit instruction. Consult relevant saved category summaries for later questions and opinions. Use the active lens's format and ask for purpose when none fits. Does not retrieve transcripts.
+description: Register selected sources and track interview evidence, evolving questions and dated concepts in a configured private research workspace. Analyze supplied sources through full readings and focused unit passes. Complete numbered YouTube selections in topic groups. Map shared ideas across saved research exports. Aggregate categorized analysis chats into a discussed, dated reference summary; finalize and archive its included source chats only on that explicit instruction. Consult relevant saved category summaries for later questions and opinions. Use the active lens's format and ask for purpose when no lens or batch default fits. Does not retrieve transcripts.
 ---
 
 # Analyze a source
@@ -9,13 +9,15 @@ Own the reusable analysis method, independently of source format and analytical 
 
 ## Choose the operation
 
+For a channel catalog or numbers from one, use [channel selection and batch tracking](../analyze-youtube/references/channels.md). The listing alone requires no intake or analysis. For a selected batch, apply the method below to every video. Group closely related findings for delivery and continue through the queue. When no lens or purpose fits a selected video, default to understanding its main claims, evidence, implications and limits. This batch default avoids a pause between selections.
+
 For links selected for an ongoing research collection, including a pasted list, start with [private intake](references/private-intake.md). Record every item before acquiring material; group progress and failures in the response. Capture substantive interview exchanges and update the applicable topic using [living topics](references/living-topics.md). Registration alone is a lightweight operation. For a request to ingest interviews, continue through available evidence, topic updates and a brief account of what changed. For a full analysis, follow the readings below. For aggregation of category-matched chats, discussion, or the explicit “finalize and archive” instruction, read [rolling category summaries](references/category-summaries.md) and use its lifecycle. For later questions or opinions related to saved analyses, use that reference's retrieval mode first; do not restart ingestion or the full analysis pipeline merely to consult a summary. These are separate operations under one owner.
 
 ## Establish purpose and coverage
 
 Separate **format** (interview, paper, narrative) from **purpose** (career relevance, evaluating an argument, understanding an event). Honor an explicit question or alternative purpose. For tech-leader interviews seeking career/technology lessons, use [analyze-tech-leaders](../analyze-tech-leaders/SKILL.md) for relevance criteria. For TTRPG source analysis with a GM focus or no other stated purpose, use [analyze-ttrpg](../analyze-ttrpg/SKILL.md). Apply the evidence method here once. A lens already in use need not be invoked again.
 
-When no established lens or explicit purpose matches, ask what the user wants to learn, assess, or do with the source. Continue independent source inspection while waiting, but defer purpose-dependent conclusions. Do not request optional personal career details as a prerequisite.
+Outside a selected channel batch, when no established lens or explicit purpose matches, ask what the user wants to learn, assess, or do with the source. Continue independent source inspection while waiting, but defer purpose-dependent conclusions. Do not request optional personal career details as a prerequisite.
 
 Identify source identity, date, supplied scope, stable locators, and missing material. Preserve originals and provenance. For promotional transcripts, read [preparation](references/preparation.md) before analysis. Preparation is a separate operation producing a derivative, never a silent change to raw evidence. Supplied papers need no promotion workflow merely because this skill applies.
 
@@ -36,7 +38,7 @@ For long sources, full readings may use bounded pages and durable reading maps; 
 
 ## Evidence and final report
 
-When analyze-ttrpg is the active lens, complete the evidence passes and let that skill govern delivery, visible timestamps, filing and temporary cleanup. Its shortlist and selected expansions take the place of the default report and curated exports.
+When analyze-ttrpg is the active lens, complete the evidence passes and let that skill govern delivery, visible timestamps, filing and temporary cleanup. Use its full video review or non-video shortlist as applicable in place of the default report and curated exports.
 
 Keep source assertions, agent interpretations/recommendations, independently verified facts, uncertainty and disagreements distinct. Anchor each unit and recommendation to source IDs, page/section locators or timestamps in working evidence. Preserve counterexamples, omitted context and uncertain transcription. Use brief linked citations or locators where useful; timestamps remain in evidence records and appear in chat only when requested.
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Retrieve YouTube Transcript"
-  short_description: "Preserve YouTube speech with provenance and timestamps"
-  default_prompt: "Use $analyze-youtube to retrieve or reuse this video's transcript and preserve its provenance without analyzing it."
+  display_name: "YouTube Channels and Transcripts"
+  short_description: "List channel uploads and retrieve selected transcripts"
+  default_prompt: "Use $analyze-youtube to list this channel’s linked video titles newest first, or retrieve speech for a video link."
