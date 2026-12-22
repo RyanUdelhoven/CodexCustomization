@@ -56,7 +56,7 @@ to persist the substantive exchanges, coverage, and dated changes for each.
 Look for newly raised issues as well as active questions. Verify consequential
 changes against the original passage. Finish with what arrived, what resumed,
 what changed, and which passages merit attention. For incomplete batches,
-include the remaining states. A TTRPG shortlist and its approved GM filings
+include the remaining states. TTRPG reviews and directly approved GM filings
 continue to use their own discussion workflow.
 
 ## Import a previous library

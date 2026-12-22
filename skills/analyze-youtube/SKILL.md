@@ -1,11 +1,15 @@
 ---
 name: analyze-youtube
-description: Retrieve and preserve YouTube transcripts using captions or free local Whisper transcription, with source provenance, original timestamps, durable reuse and resumability. Use when speech is needed from a YouTube link. Preparation and analysis belong to analyze-source; this skill only pulls transcripts.
+description: List a YouTube channel’s linked titles in a numbered catalog on a channel URL alone or on request. Resolve later video numbers and ranges for batch analysis. Retrieve and preserve YouTube transcripts using captions or free local Whisper transcription, with source provenance, original timestamps, durable reuse and resumability. Use when speech is needed from a YouTube link. Hand preparation and analysis to analyze-source.
 ---
 
-# Retrieve YouTube speech
+# List YouTube uploads and retrieve speech
 
-Own transcript acquisition only. The historical name remains for compatibility. A bare link without a request does not automatically authorize downloads. For analysis requests, obtain missing speech here, then hand the returned source to [analyze-source](../analyze-source/SKILL.md); [analyze-tech-leaders](../analyze-tech-leaders/SKILL.md) supplies career relevance for tech-leader interviews. Retrieval-only requests stop after the source handoff: do not clean, interpret, fact-check or synthesize.
+For a channel URL alone, a channel listing request or a follow-up choosing video numbers, use [channel catalogs](references/channels.md). An explicit different request controls. Channel discovery ends at the list until the user selects videos. Resolve numbers against that exact list before handing the batch to [analyze-source](../analyze-source/SKILL.md).
+
+## Individual videos
+
+A bare video link without a request does not automatically authorize downloads. For analysis requests, obtain missing speech here, then hand the returned source to [analyze-source](../analyze-source/SKILL.md); [analyze-tech-leaders](../analyze-tech-leaders/SKILL.md) supplies career relevance for tech-leader interviews. Retrieval-only requests stop after the source handoff: do not clean, interpret, fact-check or synthesize.
 
 ## Reuse and storage
 
