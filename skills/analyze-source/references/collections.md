@@ -67,6 +67,8 @@ passages and their neighbors. Start from collection status and source routing, n
 all library files. Script validation may scan hashes/coverage; it does not require
 loading that content into agent context.
 
+For quotes, classified gaps, shared ideas or a map of selected revisions, use [evidence relationships](relationships.md). Keep the existing reading and checkpoint requirements.
+
 ## Stage contracts
 
 ### 01-inventory — scope, dates, coverage and gaps

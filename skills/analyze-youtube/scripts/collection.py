@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import sys
 import library as lib
+import evidence_rules as rules
 import workflow as w
 
 SHARED = {'01-inventory': 'inventory.json', '02-framework': 'framework.json',
@@ -171,6 +172,7 @@ def state(path, purpose=None):
 def validate(path, stage, value, purpose=None):
     if stage == '01-inventory':
         required(value, 'scope', 'coverage', 'gaps')
+        rules.gaps(value)
         for source in keyed(value['sources']).values():
             required(source, 'kind', 'path', 'title', 'url', 'date', 'coverage', 'limitations')
             source_rows(path, source)
@@ -196,8 +198,9 @@ def validate(path, stage, value, purpose=None):
             if evidence.get('role') not in {'support', 'negative_case', 'qualification'}:
                 raise ValueError('Evidence needs a role')
             for quote in evidence.get('quotes', []):
-                if quote['passage_id'] not in evidence['passage_ids'] or not quote['text'].strip() or quote['text'] not in rows[quote['passage_id']]['text']:
-                    raise ValueError('Quote must match retained source')
+                if quote['passage_id'] not in evidence['passage_ids']:
+                    raise ValueError('Quote needs cited evidence')
+                rules.quote_text(rows[quote['passage_id']]['text'], quote['text'])
         # Explicit per-source progress prevents a few selected excerpts implying corpus coverage.
         coverage = value['coverage']
         if set(coverage) != set(inventory):
@@ -251,6 +254,7 @@ def validate(path, stage, value, purpose=None):
             memo = w.load(base(path, purpose) / '05-memos/memo.json')
             for unit in keyed(value['knowledge']).values():
                 required(unit, 'title', 'text', 'limitations')
+                rules.ideas(unit)
                 ids = refs(unit, 'claim_ids', claims)
                 refs(unit, 'evidence_ids', memo['evidence_ids'])
                 if unit.get('kind') not in {'speaker_claim', 'verified_fact', 'interpretation'}:

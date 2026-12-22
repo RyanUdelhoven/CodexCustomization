@@ -11,6 +11,7 @@ import tempfile
 
 import intake
 import research_settings
+import evidence_rules as rules
 import workflow as w
 
 DEFAULT = Path.home() / 'Documents/ChatGPT/YouTube Research'
@@ -42,15 +43,20 @@ def text(path, value):
 
 
 
-def setup(root):
+def validate_root(root):
     root = root.expanduser().resolve()
     customization_checkout = Path(__file__).resolve().parents[3]
-    customization = Path.home() / '.codex'
-    vault = Path.home() / 'Documents/Notes'
+    customization = (Path.home() / '.codex').resolve()
+    vault = (Path.home() / 'Documents/Notes').resolve()
     if any((parent / research_settings.MARKER_FILE).is_file() for parent in (root, *root.parents)):
         raise ValueError('Keep raw evidence outside the private catalog checkout')
     if any(root == p or p in root.parents for p in (customization_checkout, customization, vault)):
         raise ValueError('Use a library outside the skill, customization tree, and Obsidian vault')
+    return root
+
+
+def setup(root):
+    root = validate_root(root)
     root.mkdir(parents=True, exist_ok=True, mode=0o700)
     w.ROOT = root / 'runs'
     w.ROOT.mkdir(exist_ok=True, mode=0o700)
@@ -254,7 +260,9 @@ def checkpoint(run, stage, review):
             raise ValueError('Missing analysis brief')
     if stage == '02-preparation':
         raw = w.load(run / 'raw.json')['segments']
-        read_ids = w.load(run / 'reading-progress.json')['read_ids']
+        progress = w.load(run / 'reading-progress.json')
+        rules.gaps(progress)
+        read_ids = progress['read_ids']
         w.require_ids(read_ids, {r['id'] for r in raw})
         if set(read_ids) != {r['id'] for r in raw}:
             raise ValueError('Unread raw speech remains')
@@ -315,7 +323,7 @@ def claims(run, value):
     w.save(run / 'claims.json', value)
 
 
-def synthesis(run, report, units):
+def validate_synthesis(run, report, units):
     if not report.strip() or not isinstance(units, list):
         raise ValueError('Report and knowledge list required')
     rows = {r['id']: r for r in w.load(run / 'clean.json')['segments']}
@@ -335,9 +343,15 @@ def synthesis(run, report, units):
         for field in ('title', 'text', 'limitations'):
             if not isinstance(unit[field], str) or not unit[field].strip():
                 raise ValueError('Knowledge needs ' + field)
+        rules.ideas(unit)
         for quote in unit.get('quotes', []):
-            if quote['segment_id'] not in unit['evidence_ids'] or quote['text'] not in rows[quote['segment_id']]['text'] or not quote['text'].strip():
-                raise ValueError('Quote must match cited retained speech verbatim')
+            if quote['segment_id'] not in unit['evidence_ids']:
+                raise ValueError('Quote needs cited evidence')
+            rules.quote_text(rows[quote['segment_id']]['text'], quote['text'])
+
+
+def synthesis(run, report, units):
+    validate_synthesis(run, report, units)
     text(run / 'analysis.md', report)
     w.save(run / 'knowledge.json', units)
 
@@ -346,6 +360,8 @@ def export(root, run):
     if any(v != 'pass' for v in state(run).values()):
         raise ValueError('All stage checks must pass and be current')
     w.verify(run)
+    units = w.load(run / 'knowledge.json')
+    validate_synthesis(run, (run / 'analysis.md').read_text(), units)
     raw = w.load(run / 'raw.json')
     rows = {r['id']: r for r in w.load(run / 'clean.json')['segments']}
     revision = run.name + '-' + hashlib.sha256(''.join(digest(run / f) for files in STAGES.values() for f in files).encode()).hexdigest()[:12]
@@ -360,7 +376,7 @@ def export(root, run):
         'checks': state(run), 'private_run': os.path.relpath(run, destination)}
     records = []
     registered = {c['id']: c for c in w.load(run / 'claims.json')}
-    for unit in w.load(run / 'knowledge.json'):
+    for unit in units:
         evidence = [{'segment_id': i, 'start': rows[i]['start'], 'duration': rows[i]['duration'],
             'url': metadata['source_url'] + '&t=' + str(int(rows[i]['start']))} for i in unit['evidence_ids']]
         records.append({**unit, 'id': raw['video_id'] + ':' + revision + ':' + unit['id'],
