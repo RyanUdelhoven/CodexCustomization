@@ -1,0 +1,4 @@
+interface:
+  display_name: "ICM Architect"
+  short_description: "Design or restructure Interpretable Context Models"
+  default_prompt: "Use $icm-architect to design a small, resumable context model for this workflow."
